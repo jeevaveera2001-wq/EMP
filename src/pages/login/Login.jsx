@@ -25,7 +25,7 @@ function Login() {
   return (
     <div className="login-container">
       <div className="login-card">
-        <h2>Login</h2>
+        <h2>HGL consulting</h2>
 
         <form onSubmit={handleSubmit}>
           <div className="input-group">
